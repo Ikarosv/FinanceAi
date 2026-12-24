@@ -1,5 +1,16 @@
 # FinanceAI 💰✨
 
+Aplicação de finanças pessoais com API Django REST, categorias, transações e análise de gastos por IA.
+
+## Por onde começar
+
+- [backend/apps/finance/views.py](./backend/apps/finance/views.py)
+- [backend/apps/finance/ai_service.py](./backend/apps/finance/ai_service.py)
+
+## Sugestão de validação
+
+Cadastrar despesas fictícias em duas contas e verificar isolamento, totais e resposta quando a IA estiver indisponível.
+
 Um sistema de gestão financeira pessoal Full-Stack que vai além do registo de despesas. O FinanceAI utiliza inteligência artificial para atuar como um conselheiro financeiro, analisando os padrões de gastos do utilizador e fornecendo insights proativos para a saúde financeira.
 
 ## 🚀 Tecnologias Utilizadas
